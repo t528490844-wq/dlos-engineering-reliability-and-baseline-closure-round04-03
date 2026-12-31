@@ -1,0 +1,95 @@
+{
+  "schema": "dlos.round04-03.final-consistency-check.v1",
+  "generated_utc": "2026-12-31T14:31:48.558143+00:00",
+  "root": "C:\\Users\\SHAONVDEMENG\\Desktop\\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-03",
+  "checks_total": 10,
+  "checks_passed": 10,
+  "checks_failed": 0,
+  "all_ok": true,
+  "scope_note": "Static and read-only source checks only; SHA256SUMS/MANIFEST/ZIP integrity is verified separately by verify_package.py.",
+  "checks": [
+    {
+      "id": "C-01",
+      "status": "PASS",
+      "detail": {
+        "required": 17,
+        "missing": []
+      }
+    },
+    {
+      "id": "C-02",
+      "status": "PASS",
+      "detail": {
+        "violations": [],
+        "note": "JSON machine evidence frozen as generated (CRLF allowed)."
+      }
+    },
+    {
+      "id": "C-03",
+      "status": "PASS",
+      "detail": {
+        "head": "e0171d8d45b189ed1034cab2a69570ecee786b44",
+        "expected_head": "e0171d8d45b189ed1034cab2a69570ecee786b44",
+        "tracked_diff": "",
+        "staged_diff": ""
+      }
+    },
+    {
+      "id": "C-04",
+      "status": "PASS",
+      "detail": {
+        "data_file_count": 13,
+        "drift": [],
+        "audit_sha256": "8f196894d07862eeffced9ba7fb669e0759a1bc90710210b0000f4d34e49a970",
+        "audit_key_sha256": "f8114254f9aa4249c2520acdde1797a24f81c90d506ceafec5eb9d3a31bd89e3"
+      }
+    },
+    {
+      "id": "C-05",
+      "status": "PASS",
+      "detail": {
+        "actual": "b1cddce6ee07cc8285b3d6910ad95b65800025b437cc3dc560022f94c9761a2f",
+        "expected": "b1cddce6ee07cc8285b3d6910ad95b65800025b437cc3dc560022f94c9761a2f"
+      }
+    },
+    {
+      "id": "C-06",
+      "status": "PASS",
+      "detail": {
+        "snapshot_sha256": "8f196894d07862eeffced9ba7fb669e0759a1bc90710210b0000f4d34e49a970",
+        "expected": "8f196894d07862eeffced9ba7fb669e0759a1bc90710210b0000f4d34e49a970"
+      }
+    },
+    {
+      "id": "C-07",
+      "status": "PASS",
+      "detail": {
+        "path": "C:\\Users\\SHAONVDEMENG\\Desktop\\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\\04-archive\\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02.zip",
+        "sha256": "e29c939cd53cfae72fe01a1d7109aadbde58bd28096e43565d8c1ef0b1f5192c"
+      }
+    },
+    {
+      "id": "C-08",
+      "status": "PASS",
+      "detail": {
+        "indexed": 11,
+        "drift": []
+      }
+    },
+    {
+      "id": "C-09",
+      "status": "PASS",
+      "detail": {
+        "missing_tokens": []
+      }
+    },
+    {
+      "id": "C-10",
+      "status": "PASS",
+      "detail": {
+        "required": 9,
+        "missing": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "schema": "dlos.round04-03.wp01-audit-chain.v1",
+  "captured_local": "2026-12-31T22:16:13.402188+08:00",
+  "source_file": "E:\\Jarvis\\data\\audit.jsonl",
+  "readonly_snapshot": "C:\\Users\\SHAONVDEMENG\\Desktop\\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-03\\evidence\\wp01\\audit.jsonl.readonly-snapshot",
+  "snapshot_sha256": "8f196894d07862eeffced9ba7fb669e0759a1bc90710210b0000f4d34e49a970",
+  "source_sha256_matches_snapshot": true,
+  "size_bytes": 94507,
+  "mtime": "2026-12-31T21:37:37.056813",
+  "line_count": 142,
+  "json_record_count": 142,
+  "eol_format": "CRLF",
+  "bom": false,
+  "utf8_decodable": true,
+  "parse_errors": [],
+  "legacy_count": 28,
+  "checked_valid_count": 112,
+  "key_sha256": "f8114254f9aa4249c2520acdde1797a24f81c90d506ceafec5eb9d3a31bd89e3",
+  "key_dpapi_available": true,
+  "key_plain_len": 32,
+  "verify_api_result": {
+    "ok": false,
+    "checked": 75,
+    "legacy": 28,
+    "first_bad": 104,
+    "detail": "第 104 行的 prev 与上一条不衔接（中间有记录被删或换序）"
+  },
+  "chain_errors": [
+    {
+      "line": 104,
+      "type": "prev_break",
+      "expected_prev": "d6093fc8a114ac2a19a8ca74",
+      "actual_prev": "8457cefb09df5734902f2317",
+      "actual_mac": "d6093fc8a114ac2a19a8ca74"
+    },
+    {
+      "line": 117,
+      "type": "prev_break",
+      "expected_prev": "9e7388a21193d7b825efea1f",
+      "actual_prev": "4c11587327da8b0bb44a748b",
+      "actual_mac": "9e7388a21193d7b825efea1f"
+    }
+  ],
+  "mac_mismatch_lines": [],
+  "window_98_110": [
+    {
+      "line": 98,
+      "ts": "2026-12-16T15:25:30",
+      "request": "启动",
+      "action": "features",
+      "status": "verified",
+      "detail": "功能开关：全部关闭：路由 → 直接调用（A 阶段行为）",
+      "prev": "2800284908885b9808a13e56c83476a5dd33687425b5daa67279c79620d593b8",
+      "mac": "091d618f7d6620ea4f8eda9b85b9f1129c258f376838533199eac9096f7a5e8f"
+    },
+    {
+      "line": 99,
+      "ts": "2026-12-16T15:33:25",
+      "request": "把系统音量调到30",
+      "action": "set_volume",
+      "status": "denied",
+      "detail": "用户拒绝或策略未放行，未做任何改动",
+      "prev": "091d618f7d6620ea4f8eda9b85b9f1129c258f376838533199eac9096f7a5e8f",
+      "mac": "481f00b81ff02affd05ee7b2c04becd3f8a90a9351207e52f7b3c20005fe3137"
+    },
+    {
+      "line": 100,
+      "ts": "2026-12-16T15:33:25",
+      "request": "打开记事本",
+      "action": "open_app",
+      "status": "denied",
+      "detail": "用户拒绝或策略未放行，未做任何改动",
+      "prev": "481f00b81ff02affd05ee7b2c04becd3f8a90a9351207e52f7b3c20005fe3137",
+      "mac": "62272ca0480c1a3256d5de7f0fed6070d71fa936d6738188e56aa8bac918b2fa"
+    },
+    {
+      "line": 101,
+      "ts": "2026-12-16T15:33:28",
+      "request": "打开网页 https://example.com",
+      "action": "open_url",
+      "status": "denied",
+      "detail": "用户拒绝或策略未放行，未做任何改动",
+      "prev": "62272ca0480c1a3256d5de7f0fed6070d71fa936d6738188e56aa8bac918b2fa",
+      "mac": "4e4ad4b2ee26bcd4ef60e04920eea1d61da4d4745460f894c88c9c402e501646"
+    },
+    {
+      "line": 102,
+      "ts": "2026-12-16T15:33:28",
+      "request": "帮我搜索一下今天的天气",
+      "action": "web_search",
+      "status": "denied",
+      "detail": "用户拒绝或策略未放行，未做任何改动",
+      "prev": "4e4ad4b2ee26bcd4ef60e04920eea1d61da4d4745460f894c88c9c402e501646",
+      "mac": "8457cefb09df5734902f231768759a0fe8b249a2235f384bfe29eb5011f589ba"
+    },
+    {
+      "line": 103,
+      "ts": "2026-12-16T15:34:38",
+      "request": "启动",
+      "action": "features",
+      "status": "verified",
+      "detail": "功能开关：全部关闭：路由 → 直接调用（A 阶段行为）",
+      "prev": "8457cefb09df5734902f231768759a0fe8b249a2235f384bfe29eb5011f589ba",
+      "mac": "d6093fc8a114ac2a19a8ca7487dc8394b9ae60184ece3481eb5bdf04c84112a2"
+    },
+    {
+      "line": 104,
+      "ts": "2026-12-16T15:34:38",
+      "request": "启动",
+      "action": "features",
+      "status": "verified",
+      "detail": "功能开关：全部关闭：路由 → 直接调用（A 阶段行为）",
+      "prev": "8457cefb09df5734902f231768759a0fe8b249a2235f384bfe29eb5011f589ba",
+      "mac": "d6093fc8a114ac2a19a8ca7487dc8394b9ae60184ece3481eb5bdf04c84112a2"
+    },
+    {
+      "line": 105,
+      "ts": "2026-12-16T15:35:41",
+      "request": "把系统音量调到三十",
+      "action": "set_volume",
+      "status": "rejected",
+      "detail": "参数校验未通过：缺少必填参数 level",
+      "prev": "d6093fc8a114ac2a19a8ca7487dc8394b9ae60184ece3481eb5bdf04c84112a2",
+      "mac": "e1c444cb589eb757e7a5e2863e96fb1cab7b2c6a6d91e70bfc9be28c1f4ba4a2"
+    },
+    {
+      "line": 106,
+      "ts": "2026-12-16T15:36:45",
+      "request": "把音量调到百分之三十",
+      "action": "set_volume",
+      "status": "rejected",
+      "detail": "参数校验未通过：缺少必填参数 level",
+      "prev": "e1c444cb589eb757e7a5e2863e96fb1cab7b2c6a6d91e70bfc9be28c1f4ba4a2",
+      "mac": "6c6bb0a8c5daf327eeff861076828c5c205ca8535616cac4a33a50cddbd7fb3f"
+    },
+    {
+      "line": 107,
+      "ts": "2026-12-16T15:36:46",
+      "request": "帮我搜索一下今天的天气",
+      "action": "web_search",
+      "status": "denied",
+      "detail": "用户拒绝或策略未放行，未做任何改动",
+      "prev": "6c6bb0a8c5daf327eeff861076828c5c205ca8535616cac4a33a50cddbd7fb3f",
+      "mac": "b7e1ed1aa60b30f53346bb173675aab836d28be6e9eec404fd0d2d156366e24b"
+    },
+    {
+      "line": 108,
+      "ts": "2026-12-16T15:36:46",
+      "request": "打开计算器",
+      "action": "open_app",
+      "status": "denied",
+      "detail": "用户拒绝或策略未放行，未做任何改动",
+      "prev": "b7e1ed1aa60b30f53346bb173675aab836d28be6e9eec404fd0d2d156366e24b",
+      "mac": "17f7eb49ed147ad9376f616a739f4d83319c387ab3ab41500580c90a373071ab"
+    },
+    {
+      "line": 109,
+      "ts": "2026-12-16T15:36:54",
+      "request": "帮我搜索一下今天的天气",
+      "action": "web_search",
+      "status": "verified",
+      "detail": "已在 bing 搜索「今天的天气」",
+      "prev": "17f7eb49ed147ad9376f616a739f4d83319c387ab3ab41500580c90a373071ab",
+      "mac": "8dfbdd5435e8d028bdc329f3a7fcc61b106980c1462fd053edc84302fe05c1c0"
+    },
+    {
+      "line": 110,
+      "ts": "2026-12-16T15:39:26",
+      "request": "启动",
+      "action": "features",
+      "status": "verified",
+      "detail": "功能开关：全部关闭：路由 → 直接调用（A 阶段行为）",
+      "prev": "8dfbdd5435e8d028bdc329f3a7fcc61b106980c1462fd053edc84302fe05c1c0",
+      "mac": "58f4ef61c100aa3fbde5ab036f672979d0bc45d430479c8aacb3acb7dd65b602"
+    }
+  ],
+  "line103_mac_appears_as_prev_at": [
+    105
+  ],
+  "line104_mac_appears_at": [
+    103,
+    104
+  ],
+  "line103_mac": "d6093fc8a114ac2a19a8ca7487dc8394b9ae60184ece3481eb5bdf04c84112a2",
+  "line104_mac": "d6093fc8a114ac2a19a8ca7487dc8394b9ae60184ece3481eb5bdf04c84112a2",
+  "line104_prev": "8457cefb09df5734902f231768759a0fe8b249a2235f384bfe29eb5011f589ba",
+  "timestamp_nonmonotonic": [],
+  "timestamp_nonmonotonic_count": 0,
+  "duplicate_timestamps": [
+    [
+      "2026-12-04T19:03:51",
+      2
+    ],
+    [
+      "2026-12-04T19:18:59",
+      2
+    ],
+    [
+      "2026-12-04T19:46:40",
+      3
+    ],
+    [
+      "2026-12-04T20:14:13",
+      2
+    ],
+    [
+      "2026-12-16T15:33:25",
+      2
+    ],
+    [
+      "2026-12-16T15:33:28",
+      2
+    ],
+    [
+      "2026-12-16T15:34:38",
+      2
+    ],
+    [
+      "2026-12-16T15:36:46",
+      2
+    ],
+    [
+      "2026-12-16T15:44:48",
+      2
+    ]
+  ],
+  "duplicate_timestamp_count": 9
+}

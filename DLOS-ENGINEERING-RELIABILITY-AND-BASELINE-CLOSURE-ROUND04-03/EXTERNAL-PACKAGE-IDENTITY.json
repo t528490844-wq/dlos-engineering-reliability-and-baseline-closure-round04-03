@@ -1,0 +1,21 @@
+{
+  "schema": "dlos.round04-03.external-archive-identity.v1",
+  "task_id": "DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-03",
+  "generated_utc": "2026-12-31T14:31:48.773627+00:00",
+  "archive_name": "PACKAGE.zip",
+  "archive_size_bytes": 95468,
+  "archive_sha256": "4cbbc0c1952e72f6da46c76b8dbf65ae644e4b2a3db2873e68cb12b2858ff5de",
+  "member_count": 39,
+  "directory_entry_count": 0,
+  "uncompressed_total_bytes": 262511,
+  "crc_testzip": "PASS",
+  "self_reference": false,
+  "excluded_from_zip": [
+    "PACKAGE.zip",
+    "PACKAGE.zip.sha256",
+    "EXTERNAL-PACKAGE-IDENTITY.json"
+  ],
+  "manifest_entry_count": 39,
+  "sha256sums_entry_count": 37,
+  "note": "整包SHA仅记录于ZIP外部；内部MANIFEST声明 self_reference=true 且 sha256=null。"
+}

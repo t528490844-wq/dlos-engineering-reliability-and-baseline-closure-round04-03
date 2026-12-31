@@ -1,0 +1,291 @@
+{
+  "schema": "dlos.round04-03.input-baseline-registry.v1",
+  "captured_utc": "2026-12-31T14:18:33.048709+00:00",
+  "owner_task_baseline": {
+    "branch": "master",
+    "head": "e0171d8d45b189ed1034cab2a69570ecee786b44",
+    "version_string": "0.35.8",
+    "historical_tag": "v0.35.8",
+    "historical_tag_commit": "6be35dc0552ed5daf01a59b7eec2023b00fc3d7f",
+    "tracked_diff_bytes": 0,
+    "staged_diff_bytes": 0,
+    "tracked_count": 709,
+    "untracked_count": 5172
+  },
+  "round04_02_input": {
+    "entry": "本地交付包（Owner 在工作区提供；本轮不重新部署、不修改原包）",
+    "directory": "C:\\Users\\SHAONVDEMENG\\Desktop\\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02",
+    "archive": "C:\\Users\\SHAONVDEMENG\\Desktop\\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\\04-archive\\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02.zip",
+    "archive_size_bytes": 129694,
+    "archive_sha256": "e29c939cd53cfae72fe01a1d7109aadbde58bd28096e43565d8c1ef0b1f5192c",
+    "external_identity": {
+      "schema": "dlos.engineering-reliability.round04-02.external-archive-identity.v1",
+      "generated_utc": "2026-12-31T13:52:08.297256+00:00",
+      "archive_name": "DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02.zip",
+      "archive_path": "C:\\Users\\SHAONVDEMENG\\Desktop\\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02\\04-archive\\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02.zip",
+      "archive_size_bytes": 129694,
+      "archive_sha256": "e29c939cd53cfae72fe01a1d7109aadbde58bd28096e43565d8c1ef0b1f5192c",
+      "member_count": 45,
+      "directory_entry_count": 0,
+      "self_reference": false,
+      "note": "ZIP SHA-256 intentionally stored only outside the archive to avoid circular hash dependency; test-copy/ (990 MB full git clone) excluded."
+    },
+    "manifest_counts": {
+      "readable_reports": 12,
+      "verification_files": 2,
+      "deliverable_files": 14,
+      "evidence_files": 32,
+      "sha256sums_entries": 44,
+      "manifest_verified_entries": 45
+    },
+    "manifest_self_sha256": "1ae62292da3eb8cc161d24e1a09c285b42adb726551dcd14c936b47b2e076975",
+    "sha256sums_sha256": "d2e0671dd91d0a882002e308eb75d129ac93f560bb2354e86afd4bf60ddc53d5",
+    "readme_sha256": "7ca6bccd753e7770034534653e55a7b0e14d28f526b07a34ede134442c73b403",
+    "regression_evidence_sha256": {
+      "full-regression-run1.log": "1a5ab6b679080afec6e9c954012cce5924451ccd21f8812c7e334eb22c090a36",
+      "full-regression-run2.log": "b8dea203b275d34efebe91182fb543bae4cbe790ba448bd5c3b47961ce1c5cbe",
+      "full-regression-run3.log": "287f54d83da857abcb71cf296bef51be505aaa194dbf94c3d6353efde79e8e65",
+      "formal-gate-run1.log": "e400271b0477150a9c11e058d62250173f2014408d69825491053bc337bc54df",
+      "run2-startup-test.json": "51ff0783b7f55cf29d2cc001a7df41be4dded320e645739d2559d5c64b2ef6ea",
+      "r402-short-leak.jsonl": "f6e68b2cae1e45453086dec13f676470653e92fd9b053f79daafb5ebe91991e6",
+      "l4-probe.log": "aec3270ec2aaed938d0afa2e214eebe09c61c62e4f72c1fe231f9c3108d5d3ad"
+    }
+  },
+  "key_files": {
+    "config.toml": {
+      "source_bytes": 19494,
+      "source_sha256": "b1cddce6ee07cc8285b3d6910ad95b65800025b437cc3dc560022f94c9761a2f",
+      "head_blob_sha256": "82012ad7a14e872b726cc3af430de3c2803abbf68548610ca5718b944b7ee2d5",
+      "tracked": true
+    },
+    "launch.pyw": {
+      "source_bytes": 3119,
+      "source_sha256": "13802eba9f6fd3e47b212af3e12c9e2ffa01218146c83dc9f23ded524f693307",
+      "head_blob_sha256": "ccd5c44ca9ad2965738fedc61ca6322f3f34e0876ad229cdd546d8bbfbabeed2",
+      "tracked": true
+    },
+    "app.py": {
+      "source_bytes": 2154,
+      "source_sha256": "a3f40a2bce6a1b9c37939e5ccbdec7f2bc604ecd475a59924d34d8393afc3b26",
+      "head_blob_sha256": "4eef8fef47809421581729911448facf760860a7aa4108863a9a599cf5b6fef2",
+      "tracked": true
+    },
+    "Jarvis.bat": {
+      "source_bytes": 204,
+      "source_sha256": "ef23432afbaa61b16383ab479b7a617d02ac3131ab2bace34f1704d0e135b8ba",
+      "head_blob_sha256": "54e894895bd17fc9c5cc8dca3d9d0220e47d3fe6f093e3e192668d0681cd8bcd",
+      "tracked": true
+    },
+    "jarvis/__init__.py": {
+      "source_bytes": 542,
+      "source_sha256": "12ad37e20613e00af24b7973cca27701289be01c6ad0d98a7c0f063bc884674f",
+      "head_blob_sha256": "698481abe4eb8883465813ce8e24883e64256a155b5fe2626c331921602be81e",
+      "tracked": true
+    },
+    "jarvis/config.py": {
+      "source_bytes": 7166,
+      "source_sha256": "6da0e27d65b7abe2c991ce4a9954ad8cb311051b6039fb804e612f4d1e5404f9",
+      "head_blob_sha256": "1300b8d796564bc7391d324613503f53a46ef667f9c96fa2f45b426b95a4983c",
+      "tracked": true
+    },
+    "jarvis/server/app.py": {
+      "source_bytes": 80427,
+      "source_sha256": "0112b163ba0a50e7af3ddabc97843f552f60d4e22b946fd491e6414259139934",
+      "head_blob_sha256": "250ccc46fde57ee457e165fda8ee45bf4b72c56c7b9c9f45be68658f5e459072",
+      "tracked": true
+    },
+    "jarvis/core/audit.py": {
+      "source_bytes": 14105,
+      "source_sha256": "b9ddae097dceafc3aae00458fb59407efc22146b3b56a658a11ed2b17cb019e3",
+      "head_blob_sha256": "44d02f4ab20c1f5189e8cb728b18b641387d42bb08f1d6fe39b66d375f7c8e54",
+      "tracked": true
+    },
+    "jarvis/core/sovereign.py": {
+      "source_bytes": 49149,
+      "source_sha256": "b571b40f0065443ec58277c8c9d85ae19b414e7f391a5e029d11cf175b67db70",
+      "head_blob_sha256": "5724762818cc9e06dd5a664df4008f28257471b729fb164952fbc25e565c3eeb",
+      "tracked": true
+    },
+    "jarvis/core/comfy.py": {
+      "source_bytes": 16075,
+      "source_sha256": "b64f565e4928ffcf95f53991130bd07d56697294cb3b606e94c8d3e93dac5796",
+      "head_blob_sha256": "74f986320b701530b62ed71448426cc5383ce4d60772422406500721b9c2da85",
+      "tracked": true
+    },
+    "jarvis/core/reserve_flags.py": {
+      "source_bytes": 4062,
+      "source_sha256": "50287de945d1cd9d7481432d10904341d406cc85db2f84d491fbc99dfd31fa85",
+      "head_blob_sha256": "8ce259243347a396b365abaac7167a9a753da9e4a0603e9e36e1e9ffdc9a3249",
+      "tracked": true
+    },
+    "jarvis/security/deps.py": {
+      "source_bytes": 4291,
+      "source_sha256": "4463bd2d15cb92bd1100bd12019b304154a6248a6a01d7952e8af5bd0b1468a2",
+      "head_blob_sha256": "9c10d227648054ab7f3d4e0db832b4fb5b83b2c9a88a89fb836d362b662b255f",
+      "tracked": true
+    },
+    "jarvis/ui/echo.js": {
+      "source_bytes": 72356,
+      "source_sha256": "5cc2aa45c20a2bb76c5b3ecc6e9451b793bcdb0a905671c6afa65518afeb2833",
+      "head_blob_sha256": "949a2be99e6d86066743f94e4b65aebb6449f22505481ca77fc0b1b6bff06e0e",
+      "tracked": true
+    },
+    "jarvis/ui/index.html": {
+      "source_bytes": 22905,
+      "source_sha256": "6bb1e7bd7cace978080b74af847c11c21e88be493bead1abef6cbf593e1ce4be",
+      "head_blob_sha256": "873edfdf21ad18531028335840c56d852a6d72f1383a941ef7558e3ae1447ec4",
+      "tracked": true
+    },
+    "tests/run_all.py": {
+      "source_bytes": 3893,
+      "source_sha256": "ad47881d6f201d8f91c7d8dd4f3624f6f41b1debfcdbb6195897e8ffb334441e",
+      "head_blob_sha256": "7ad488193d55970d5249d526213c1c5ebd9232c1afe489ac44489280cacdc2a9",
+      "tracked": true
+    },
+    "tests/test_e2e.py": {
+      "source_bytes": 14344,
+      "source_sha256": "e457e2d45b614889d2bd881438e285d74182ddedc163aae5835310691b76bdd5",
+      "head_blob_sha256": "ae4c6c7e45895e3a3579443cbc8a0ceec0878ae8f5f8fcbf26d077aebe2b79d7",
+      "tracked": true
+    },
+    "tests/test_reserve.py": {
+      "source_bytes": 55535,
+      "source_sha256": "706332c37ac3c8e52166ec3947205c7847f6d5a07c51e014f53b18fa56d46b85",
+      "head_blob_sha256": "bb2d193e0aacd2743d05f52bc76aef42778c20085df518205497e11b23c643a5",
+      "tracked": true
+    },
+    "tests/test_shapes.py": {
+      "source_bytes": 20090,
+      "source_sha256": "f5bd7d8dfaa16b8623302753914fc2b32fac99a1db655ef2cea2d7b6695f066c",
+      "head_blob_sha256": "c7cf80d9b8de97bd740aa678634ef023cd7872998ff78d05f3d53c446a5f3834",
+      "tracked": true
+    },
+    ".uishot/gate_on_verify.py": {
+      "source_bytes": 13423,
+      "source_sha256": "6330fcec66ab02c7c0b598de1d6fbfd017d5a5e1e08e8c592d5df5f08434f56a",
+      "head_blob_sha256": null,
+      "tracked": false
+    },
+    ".uishot/l4_probe.py": {
+      "source_bytes": 16143,
+      "source_sha256": "ec08d78575f89abf78aeab52771ae59342f5b27d7109db53aece983e5c2fdc84",
+      "head_blob_sha256": null,
+      "tracked": false
+    },
+    ".uishot/leak_soak.py": {
+      "source_bytes": 16374,
+      "source_sha256": "ee953243773ba00218fff0ca454dfa6f332aaacb66a963b1928eab62945d3c97",
+      "head_blob_sha256": null,
+      "tracked": false
+    },
+    "ENGINEERING_RULES.md": {
+      "source_bytes": 4962,
+      "source_sha256": "f3481eae1fd6800cf00d7e007f92aba0495b99942ed6d3fe42ab03f35557766d",
+      "head_blob_sha256": "4fe39af3cb79bdc5d082e8bfc2794e63aa9c654dd6c32f71105986d508e65b07",
+      "tracked": true
+    },
+    "docs/曙光计划-数字生命承载环境总纲.md": {
+      "source_bytes": 6514,
+      "source_sha256": "a24adf675faf2c3d557113681bbb772b3a7aeadbb29999a4940db5f28e4922ca",
+      "head_blob_sha256": null,
+      "tracked": false
+    }
+  },
+  "runtime_environment": {
+    "python_executable": "C:\\Users\\SHAONVDEMENG\\.workbuddy-ai\\binaries\\python\\versions\\3.13.12\\python.exe",
+    "python_version": "3.13.14 (main, Jun 11 2026, 04:04:46) [MSC v.1944 64 bit (AMD64)]",
+    "cache_tag": "cpython-313",
+    "deps_dir": "E:\\0\\pydeps",
+    "dependent_modules": {
+      "numpy": {
+        "error": "ModuleNotFoundError: No module named 'numpy'"
+      },
+      "cv2": {
+        "error": "ModuleNotFoundError: No module named 'cv2'"
+      },
+      "psutil": {
+        "error": "ModuleNotFoundError: No module named 'psutil'"
+      },
+      "websocket": {
+        "error": "ModuleNotFoundError: No module named 'websocket'"
+      }
+    }
+  },
+  "original_audit_and_data_state": {
+    "data_dir": "E:\\Jarvis\\data",
+    "files": {
+      "audit.jsonl": {
+        "bytes": 94507,
+        "mtime": "2026-12-31T21:37:37.056813",
+        "sha256": "8f196894d07862eeffced9ba7fb669e0759a1bc90710210b0000f4d34e49a970"
+      },
+      "audit.key": {
+        "bytes": 300,
+        "mtime": "2026-12-05T14:20:56.311469",
+        "sha256": "f8114254f9aa4249c2520acdde1797a24f81c90d506ceafec5eb9d3a31bd89e3"
+      },
+      "auth.jsonl": {
+        "bytes": 167,
+        "mtime": "2026-12-05T18:56:47.452315",
+        "sha256": "5a99fdbe72c0d6e3d2a517305d5a187c79070c5b6c2e8dfb30849c9971720eea"
+      },
+      "idempotency.db": {
+        "bytes": 4096,
+        "mtime": "2026-12-07T16:19:50.829481",
+        "sha256": "0ab48b25cba617ed3a4acca0161813b314c095ef63544bb4af60769eb1012977"
+      },
+      "idempotency.db-shm": {
+        "bytes": 32768,
+        "mtime": "2026-12-31T21:37:36.463376",
+        "sha256": "a0c3b3c11562f99ddd4726a6eed7568cb3a81b1f794d9b377a988ec9ab8d17f0"
+      },
+      "idempotency.db-wal": {
+        "bytes": 201912,
+        "mtime": "2026-12-16T16:01:19.980810",
+        "sha256": "df4f599d089230ec6623284cbc695fc3379e55823f9b088a64d92217b98bcfdb"
+      },
+      "identity.json": {
+        "bytes": 1179,
+        "mtime": "2026-12-14T21:22:49.865387",
+        "sha256": "bb78b593e027cd454e7572e9031d2da16a209b0f9b7914f3aacaa096ed9bdf03"
+      },
+      "identity.key": {
+        "bytes": 300,
+        "mtime": "2026-12-05T18:56:46.699217",
+        "sha256": "1da835c49d9b2a788eef31f5f17caaa25c4e7dc72885279e323845bbaf6da176"
+      },
+      "lessons.db": {
+        "bytes": 20480,
+        "mtime": "2026-12-09T19:30:44.513046",
+        "sha256": "a4d88b94115eeac777061437ea59249408c4d9b0fcfdd1a3b6614db788338033"
+      },
+      "memory.db": {
+        "bytes": 90112,
+        "mtime": "2026-12-16T16:01:20.107426",
+        "sha256": "8ccdbb73b26e14c93ded875e16867b4502d6e48c27811090ef25deeafbc3ddb2"
+      },
+      "tasks.db": {
+        "bytes": 4096,
+        "mtime": "2026-12-07T16:19:51.016418",
+        "sha256": "0ab48b25cba617ed3a4acca0161813b314c095ef63544bb4af60769eb1012977"
+      },
+      "tasks.db-shm": {
+        "bytes": 32768,
+        "mtime": "2026-12-31T21:37:36.470631",
+        "sha256": "31b02759fdae3329300c40a6766074f7cb5a73af6c18a32ca0e9e6e33f5d0209"
+      },
+      "tasks.db-wal": {
+        "bytes": 1223672,
+        "mtime": "2026-12-16T16:01:16.655616",
+        "sha256": "bd30f9199b6248d4e5c2025df9780130194304f1d5ea37a6c777a2b6d9b2c942"
+      }
+    },
+    "note": "只读登记；未重写、未删除、未重签任何原始审计记录。"
+  },
+  "four_scope_separation": {
+    "A_owner_baseline": "master @ e0171d8 (0.35.8; tag v0.35.8 -> 6be35dc)",
+    "B_developer_active_workspace": "C:\\Users\\SHAONVDEMENG\\Desktop\\Jarvis",
+    "C_independent_work_dir": "C:\\Users\\SHAONVDEMENG\\Desktop\\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-03",
+    "D_historical_deliverables": "C:\\Users\\SHAONVDEMENG\\Desktop\\DLOS-ENGINEERING-RELIABILITY-AND-BASELINE-CLOSURE-ROUND04-02 及 Jarvis/deliver/**（只读）"
+  }
+}
